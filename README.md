@@ -27,5 +27,5 @@ _Nothing here yet._
 |---|---|---|---|
 | [**SwinJSCC-secure**](https://github.com/notrealqt/SwinJSCC-secure) | Implementation of "Secure Semantic Communications with Adversarial Training and Active Eavesdropper" | Python | 2026-06-18 |
 
-<sub>Last updated: 2027-01-01</sub>
+<sub>Last updated: 2027-01-02</sub>
 <!-- REPOS:END -->
